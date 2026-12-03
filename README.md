@@ -12,7 +12,7 @@
 <p align="center">
   <a href="mailto:pranavj304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://medium.com/@pranav072bex"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://www.wesionary.team/"><img src="https://img.shields.io/badge/wesionaryTEAM-02569B?style=flat-square&logo=googlechrome&logoColor=white" alt="Wesionary Team" /></a>
+  <a href="https://pranavjha.com.np"><img src="https://img.shields.io/badge/pranavjha.com.np-3b2412?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://github.com/pranavo72bex?tab=followers"><img src="https://img.shields.io/github/followers/pranavo72bex?style=flat-square&logo=github&label=Followers&color=24292e" alt="Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=pranavo72bex&style=flat-square&color=13B9FD&label=Profile+views" alt="Profile views" />
 </p>
@@ -21,7 +21,7 @@
 
 ## About
 
-I'm a **Flutter & mobile engineer** at **[Wesionary Team](https://www.wesionary.team/)** in Kathmandu, Nepal. I build cross-platform apps with Flutter and Dart, and I like taking a product from the first sketch through to release.
+I'm a **Flutter & mobile engineer** at **Wesionary Team** in Kathmandu, Nepal. I build cross-platform apps with Flutter and Dart, and I like taking a product from the first sketch through to release.
 
 Outside client work I build **open-source developer tools**. Lately that's meant Rust desktop apps and Python tooling for LLM workflows.
 
